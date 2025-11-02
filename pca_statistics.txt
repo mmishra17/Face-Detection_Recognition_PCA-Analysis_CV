@@ -1,0 +1,15 @@
+PCA ANALYSIS STATISTICS
+============================================================
+
+Number of images: 3
+Original image size: (64, 64)
+Original dimension: 4096 pixels
+Number of components: 2
+Reduced dimension: 2
+Compression ratio: 0.05%
+Total explained variance: 100.00%
+
+Explained Variance per Component:
+------------------------------------------------------------
+PC 1: 59.6816%
+PC 2: 40.3185%
